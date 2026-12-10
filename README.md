@@ -59,6 +59,7 @@ Isolation for the code and processes an agent runs.
 - [bubblewrap](https://github.com/containers/bubblewrap) - Low-level unprivileged sandboxing tool used by Flatpak and agent runtimes.
 - [nsjail](https://github.com/google/nsjail) - Process isolation with Linux namespaces, cgroups, rlimits and seccomp-bpf filters.
 - [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Kubernetes `Sandbox` resource and controller for isolated, stateful, singleton workloads such as agent runtimes, delegating isolation to runtimes like gVisor or Kata Containers.
+- [FinShield](https://github.com/finogeeks/finsafe) - Windows x64 sandbox launcher for Hermes Desktop that confines the execution Host in AppContainer while keeping the desktop UI outside the sandbox (binary distribution).
 
 ## Scanners for MCP servers and skills
 
